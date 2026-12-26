@@ -2,7 +2,7 @@
 
 Engineering delivery and managed operations, handled through asynchronous written communication.
 
-Website: https://landing-c3051ea9.instai.dev/
+Website: <https://landing-c3051ea9.instai.dev/>
 
 ## Areas of work
 
@@ -15,5 +15,5 @@ Website: https://landing-c3051ea9.instai.dev/
 
 ## Related
 
-- 3D engineering portfolio: https://landing-39cb7da5.instai.dev/
-- Voice latency budget calculator: https://voice-ai-latency-calc.instai.dev/
+- 3D engineering portfolio: <https://landing-39cb7da5.instai.dev/>
+- Voice latency budget calculator: <https://voice-ai-latency-calc.instai.dev/>
